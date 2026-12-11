@@ -1,6 +1,6 @@
-# Personal site – Aminata Mariétou GUEYE
+# Personal site – Aminata Marietou GUEYE
 
-Personal website of Aminata Mariétou GUEYE, Data & AI Solution Architect and Microsoft Certified Trainer.
+Personal website of Aminata Marietou GUEYE, Data & AI Solution Architect and Microsoft Certified Trainer.
 
 Static site (HTML, CSS, a few lines of JavaScript). No build step. Hosted on GitHub Pages.
 
@@ -12,6 +12,7 @@ assets/style.css    # styles
 assets/main.js      # project filters
 assets/portrait.jpg # profile photo
 assets/favicon.svg  # favicon
+fr/index.html       # French version
 .nojekyll           # serve files as-is on GitHub Pages
 ```
 
@@ -30,4 +31,4 @@ Technical articles live on [amgueye.dev](https://amgueye.dev).
 
 ## License
 
-© Aminata Mariétou GUEYE. All rights reserved. The content of this repository (texts, photo, design) may not be reused without permission.
+© Aminata Marietou GUEYE. All rights reserved. The content of this repository (texts, photo, design) may not be reused without permission.
