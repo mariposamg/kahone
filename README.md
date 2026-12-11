@@ -1,4 +1,4 @@
-# Personal site – Aminata Marietou GUEYE
+# Kahone – Aminata Marietou GUEYE
 
 Personal website of Aminata Marietou GUEYE, Data & AI Solution Architect and Microsoft Certified Trainer.
 

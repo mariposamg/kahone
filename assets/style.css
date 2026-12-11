@@ -160,3 +160,4 @@ p { margin: 0; }
 .offer-wide > div { display: flex; flex-direction: column; gap: 8px; flex: 1 1 360px; }
 .case .result { font-size: 14px; font-weight: 500; color: var(--ink); border-left: 3px solid var(--accent); padding-left: 10px; }
 .nav-pill a.lang { font-weight: 600; color: var(--accent); border-left: 1px solid var(--line); border-radius: 0 999px 999px 0; }
+.nav-pill a.brand { font-family: var(--serif); font-weight: 600; font-size: 16px; color: var(--ink); border-right: 1px solid var(--line); border-radius: 999px 0 0 999px; }
