@@ -12,6 +12,7 @@ assets/style.css    # styles
 assets/main.js      # project filters
 assets/portrait.jpg # profile photo
 assets/favicon.svg  # favicon
+fr/index.html       # French version
 .nojekyll           # serve files as-is on GitHub Pages
 ```
 
