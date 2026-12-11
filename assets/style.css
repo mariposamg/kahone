@@ -145,3 +145,17 @@ p { margin: 0; }
   .btn, .article { transition: none; }
   .btn:hover, .article:hover { transform: none; }
 }
+
+/* Services */
+.pillars { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 28px; }
+.pillar { display: flex; flex-direction: column; gap: 16px; }
+.pillar-head { display: flex; flex-direction: column; gap: 8px; }
+.pillar-head h3 { font-size: 24px; line-height: 1.25; }
+.pillar-tag { align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-dark); background: var(--accent-soft); border-radius: 999px; padding: 5px 12px; }
+.offers { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; counter-reset: offer; }
+.offer { padding: 20px 22px; gap: 6px; position: relative; padding-left: 58px; }
+.offer::before { counter-increment: offer; content: counter(offer); position: absolute; left: 22px; top: 20px; font-family: var(--serif); font-size: 20px; font-weight: 600; color: var(--accent); }
+.offer h4, .offer-wide h4 { font-family: var(--serif); font-size: 18px; font-weight: 600; margin: 0; }
+.offer-wide { flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; background: var(--muted-surface); border-color: var(--line-2); }
+.offer-wide > div { display: flex; flex-direction: column; gap: 8px; flex: 1 1 360px; }
+.case .result { font-size: 14px; font-weight: 500; color: var(--ink); border-left: 3px solid var(--accent); padding-left: 10px; }
